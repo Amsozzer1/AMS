@@ -34,6 +34,8 @@ htmlcov/
 *.secret.yaml
 *.secret.yml
 *.secret.json
+# Live-printer e2e configs hold real serials and LAN access codes
+server/config/ams.test.*.json
 .env
 .env.*
 !.env.example
